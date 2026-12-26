@@ -1,8 +1,8 @@
 # DCIT 201 Assignment 1: Object-Oriented Programming Principles in Java
 
-**Name:** Michael Osei-Asante
-**Student ID:** 22479834
-**Repository:** https://github.com/Brain-mayo/dcit201-assignment1-java-22479834
+- **Name:** Michael Osei-Asante
+- **Student ID:** 22479834
+- **Repository:** https://github.com/Brain-mayo/dcit201-assignment1-java-22479834
 
 Requires Java 16 or newer (developed with Java 21). Run each set of commands from the top-level folder of the repository.
 
@@ -112,7 +112,7 @@ Vehicle
 
 ### Trying to override getRegistrationNumber() in Taxi
 
-I added this method to the `Taxi` class:
+If this method is added to the `Taxi` class:
 
 ```java
 @Override
@@ -121,7 +121,7 @@ public String getRegistrationNumber() {
 }
 ```
 
-The compiler produced this error:
+The compiler produces this error:
 
 ```
 Taxi.java:29: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
@@ -238,4 +238,10 @@ This occurs because `Notification` is an abstract class. Abstract classes cannot
 
 ## AI statement
 
-I used Claude (an AI assistant) to explain object-oriented programming concepts, give hints and project setup commands, review my README answers, and format this README file.
+I used Claude (an AI assistant) for this assignment. It:
+
+- explained object-oriented programming concepts and gave hints
+- reviewed my code for all four questions, pointed out errors and explained how to fix them
+- ran my programs, and produced the outputs and compiler errors shown in this README
+- reviewed my README answers, and edited and formatted this README file
+- gave project setup commands, made the Git commits, created the GitHub repository and pushed my work to it
